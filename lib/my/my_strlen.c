@@ -7,5 +7,8 @@
 
 int my_strlen(char const *str)
 {
-    return 0;
+    int i = 0;
+
+    for (; str[i] != '\0'; i++);
+    return i;
 }
