@@ -20,11 +20,3 @@ char* my_strdup(char const *src)
     str[i] = '\0';
     return str;
 }
-
-int main(void)
-{
-    char *dup = my_strdup("Hello, World!");
-    printf("%s\n", dup);
-    free(dup);
-    return 0;
-}
