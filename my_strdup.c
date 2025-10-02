@@ -9,7 +9,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-char * my_strdup(char const *src)
+char* my_strdup(char const *src)
 {
     int i = 0;
     int len = my_strlen(src) + 1;
